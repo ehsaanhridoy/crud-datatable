@@ -5,7 +5,7 @@ namespace Sario\CrudDataTable;
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\ServiceProvider;
-use Sario\CrudDataTable\Console\Commands\MakeDataTableCommand;
+use Sario\CrudDataTable\Console\Commands\MakeCrudDataTableCommand;
 use Sario\CrudDataTable\Http\Controllers\AssetController;
 use Sario\CrudDataTable\Http\CrudResponseManager;
 
@@ -43,7 +43,7 @@ class CrudDataTableServiceProvider extends ServiceProvider
             ], 'crud-datatable-assets');
 
             $this->commands([
-                MakeDataTableCommand::class,
+                MakeCrudDataTableCommand::class,
             ]);
         }
     }

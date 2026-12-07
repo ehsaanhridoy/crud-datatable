@@ -42,7 +42,7 @@ php artisan vendor:publish --tag="crud-datatable-config"
 ### 1. Generate a DataTable Class
 
 ```bash
-php artisan make:datatable UsersDataTable --model=User --crud
+php artisan make:crud-datatable UsersDataTable --model=User --crud
 ```
 
 Edit `app/DataTables/UsersDataTable.php`:

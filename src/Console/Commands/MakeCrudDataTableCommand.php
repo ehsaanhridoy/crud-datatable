@@ -6,9 +6,9 @@ use Illuminate\Console\Command;
 use Illuminate\Filesystem\Filesystem;
 use Illuminate\Support\Str;
 
-class MakeDataTableCommand extends Command
+class MakeCrudDataTableCommand extends Command
 {
-    protected $signature = 'make:datatable
+    protected $signature = 'make:crud-datatable
                             {name : The DataTable class name (e.g. UsersDataTable or Admin/UsersDataTable)}
                             {--model= : Optional Eloquent model name (e.g. User)}
                             {--crud : Include AJAX Modal CRUD header & row action buttons}

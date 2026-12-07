@@ -171,7 +171,7 @@ class CrudDataTablePackageTest extends TestCase
             File::delete($generatedPath);
         }
 
-        $this->artisan('make:datatable', [
+        $this->artisan('make:crud-datatable', [
             'name' => 'InvoicesDataTable',
             '--model' => 'Invoice',
             '--crud' => true,
